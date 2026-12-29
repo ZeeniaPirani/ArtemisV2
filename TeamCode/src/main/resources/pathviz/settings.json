@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "fieldSize": 144,
+  "drawnAlliance": "red",
+  "symmetry": "rotate",
+  "eventLeadSeconds": 0.1,
+  "robot": {
+    "width": 13.5,
+    "length": 16
+  },
+  "motion": {},
+  "collisions": {
+    "on": true,
+    "boxes": null
+  },
+  "commands": []
+}
