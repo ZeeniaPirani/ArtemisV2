@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "points": [
+    {"name":"Start","x":24.1,"y":23.5,"heading":90},
+    {"name":"Point 1","x":24.1,"y":119.8,"heading":90},
+    {"name":"Point 2","x":120.3,"y":119.8,"heading":0},
+    {"name":"Point 3","x":120.3,"y":23.5,"heading":90}
+  ],
+  "paths": [
+    {"name":"Path 1","points":["Start","Point 1"],"heading":{"mode":"linear","from":"Start","to":"Point 1"}},
+    {"name":"Path 2","points":["Point 1","Point 2"],"heading":{"mode":"linear","from":"Point 1","to":"Point 2"},"headingTargets":[{"at":0.5,"degrees":0}]},
+    {"name":"Path 3","points":["Point 2","Point 3"],"heading":{"mode":"linear","from":"Point 2","to":"Point 3"}},
+    {"name":"Path 4","points":["Point 3","Start"],"heading":{"mode":"linear","from":"Point 3","to":"Start"}}
+  ],
+  "steps": [
+    {"type":"path","name":"Path 1","events":[
+      {"type":"zone","from":0.3,"to":0.745,"speed":0.5}
+    ]},
+    {"type":"path","name":"Path 2","events":[]},
+    {"type":"path","name":"Path 3","events":[]},
+    {"type":"path","name":"Path 4","events":[]}
+  ]
+}
